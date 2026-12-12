@@ -1532,7 +1532,7 @@ dependencies = [
 
 [[package]]
 name = "transmission-adapter"
-version = "0.19.1"
+version = "0.19.2"
 dependencies = [
  "async-trait",
  "axum",
